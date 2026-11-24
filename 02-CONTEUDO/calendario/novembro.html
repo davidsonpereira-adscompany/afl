@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Calendário de conteúdo da AFL para a semana da Black Friday (24 a 30/11): 5 Reels com roteiro pronto e os stories de cada dia.">
+<title>Calend&aacute;rio Novembro &mdash; AFL | ADS Company</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --laranja: #FF5C00;
+    --preto: #060606;
+    --cinza-card: #141414;
+    --cinza-claro: #888;
+    --cinza-border: rgba(255,255,255,0.06);
+    --branco: #F5F5F5;
+    --verde: #22C55E;
+    --amarelo: #FFC400;
+    --azul: #3B8BFF;
+    --serif: 'Playfair Display', Georgia, serif;
+    --sans: 'Inter', -apple-system, sans-serif;
+  }
+  *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+  body { background: var(--preto); color: var(--branco); font-family: var(--sans); font-size: 15px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  .top-bar { background: rgba(10,10,10,0.92); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border-bottom: 1px solid var(--cinza-border); padding: 14px 32px; position: sticky; top: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; }
+  .top-bar-name { font-family: var(--serif); font-size: 0.95rem; letter-spacing: 0.15em; text-transform: uppercase; color: rgba(255,255,255,0.8); }
+  .top-bar-name em { font-style: italic; color: var(--laranja); }
+  .btn-voltar { display: inline-flex; align-items: center; gap: 8px; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--laranja); text-decoration: none; border: 1px solid rgba(255,92,0,0.25); padding: 8px 18px; border-radius: 20px; transition: all 0.3s; }
+  .btn-voltar:hover { background: var(--laranja); color: #fff; }
+  .hero { padding: 76px 32px 52px; text-align: center; background: linear-gradient(180deg, #0A0705 0%, var(--preto) 100%); }
+  .hero-tag { display: inline-block; font-size: 0.6rem; font-weight: 600; letter-spacing: 0.4em; text-transform: uppercase; color: var(--laranja); margin-bottom: 20px; }
+  .hero h1 { font-family: var(--serif); font-size: clamp(1.8rem, 5vw, 2.6rem); font-weight: 400; line-height: 1.2; margin-bottom: 12px; }
+  .hero h1 em { font-style: italic; color: var(--laranja); }
+  .hero-line { width: 60px; height: 2px; background: var(--laranja); margin: 22px auto; }
+  .hero p { font-size: 0.95rem; color: var(--cinza-claro); font-weight: 300; max-width: 640px; margin: 0 auto; line-height: 1.7; }
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 0 32px 90px; }
+  .section { margin-top: 64px; }
+  .section-tag { font-size: 0.6rem; font-weight: 600; letter-spacing: 0.35em; text-transform: uppercase; color: var(--laranja); margin-bottom: 8px; }
+  .section-title { font-family: var(--serif); font-size: clamp(1.3rem, 3.5vw, 1.8rem); font-weight: 400; }
+  .section-title em { font-style: italic; color: var(--laranja); }
+  .section-desc { color: var(--cinza-claro); font-weight: 300; font-size: 0.92rem; max-width: 740px; margin-top: 10px; }
+
+  .reel { background: var(--cinza-card); border: 1px solid var(--cinza-border); border-radius: 16px; padding: 26px 28px; margin-top: 18px; }
+  .reel-head { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
+  .reel-dia { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--branco); background: rgba(255,92,0,0.15); border: 1px solid rgba(255,92,0,0.4); border-radius: 14px; padding: 5px 14px; }
+  .badge { font-size: 0.62rem; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; border-radius: 14px; padding: 5px 14px; border: 1px solid; }
+  .b-topo { color: var(--verde); border-color: rgba(34,197,94,0.4); background: rgba(34,197,94,0.08); }
+  .b-meio { color: var(--azul); border-color: rgba(59,139,255,0.4); background: rgba(59,139,255,0.08); }
+  .b-fundo { color: var(--amarelo); border-color: rgba(255,196,0,0.4); background: rgba(255,196,0,0.08); }
+  .reel h3 { font-family: var(--serif); font-size: 1.2rem; font-weight: 400; margin-bottom: 12px; }
+  .campo { margin-top: 12px; }
+  .campo-label { font-size: 0.6rem; font-weight: 700; letter-spacing: 0.28em; text-transform: uppercase; color: var(--amarelo); margin-bottom: 5px; }
+  .campo p { font-size: 0.9rem; color: #CCC; font-weight: 300; }
+  .fala { background: #0D0D10; border-left: 3px solid var(--amarelo); border-radius: 0 10px 10px 0; padding: 12px 16px; margin-top: 6px; font-size: 0.92rem; font-style: italic; color: var(--branco); }
+  .tela { display: inline-block; background: #0D0D10; border: 1px solid rgba(255,255,255,0.12); border-radius: 8px; padding: 8px 14px; font-size: 0.88rem; font-weight: 600; margin-top: 4px; }
+
+  .story-tabela { width: 100%; border-collapse: collapse; margin-top: 14px; }
+  .story-tabela th { font-size: 0.62rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--cinza-claro); text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--cinza-border); }
+  .story-tabela td { font-size: 0.88rem; font-weight: 300; color: #DDD; padding: 12px 14px; border-bottom: 1px solid var(--cinza-border); vertical-align: top; }
+  .story-tabela tr:last-child td { border-bottom: none; }
+  .story-tabela td strong { color: var(--amarelo); font-weight: 600; }
+  .tabela-scroll { overflow-x: auto; }
+  .card { background: var(--cinza-card); border: 1px solid var(--cinza-border); border-radius: 16px; padding: 28px 30px; margin-top: 18px; }
+  .nota { background: rgba(255,196,0,0.07); border: 1px solid rgba(255,196,0,0.2); border-radius: 12px; padding: 16px 20px; margin-top: 18px; font-size: 0.88rem; color: #DDC; font-weight: 300; }
+  .nota strong { color: var(--amarelo); }
+  @media (max-width: 600px) { .wrap { padding: 0 18px 70px; } .hero { padding: 56px 18px 42px; } .reel, .card { padding: 20px 18px; } .top-bar { padding: 12px 18px; } }
+</style>
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="top-bar-name">AFL &middot; <em>ADS Company</em></div>
+  <a class="btn-voltar" href="index.html">&larr; Calend&aacute;rio de Conte&uacute;do</a>
+</div>
+
+<div class="hero">
+  <div class="hero-tag">Novembro &middot; 24 a 30</div>
+  <h1>Semana da <em>Black Friday</em></h1>
+  <div class="hero-line"></div>
+  <p>Um ciclo completo: 5 v&iacute;deos no clima da Black Friday da Obra, um por dia &uacute;til, mais os stories de cada dia. Grave tudo de uma vez na segunda e publique ao longo da semana.</p>
+</div>
+
+<div class="wrap">
+
+  <div class="section">
+    <div class="section-tag">Reels da semana</div>
+    <div class="section-title">5 v&iacute;deos, <em>roteiro pronto</em></div>
+
+    <div class="reel">
+      <div class="reel-head"><span class="reel-dia">Seg &middot; 24/11</span><span class="badge b-topo">Gente nova</span></div>
+      <h3>A conta que n&atilde;o fecha</h3>
+      <div class="campo"><div class="campo-label">Como gravar</div><p>Um dos s&oacute;cios parado no p&aacute;tio, bra&ccedil;os cruzados, olhando pra c&acirc;mera. O v&iacute;deo &eacute; s&oacute; o fundo &mdash; a frase na tela carrega tudo. 8 segundos.</p></div>
+      <div class="campo"><div class="campo-label">Frase na tela</div><br><span class="tela">Or&ccedil;amento de obra: ou sobra pro material, ou sobra pra ferramenta. Os dois n&atilde;o d&aacute;.</span></div>
+      <div class="campo"><div class="campo-label">Legenda</div><p>Por isso existe aluguel. 😄 Marca aquele amigo que t&aacute; nessa luta. #barreiras #obra</p></div>
+    </div>
+
+    <div class="reel">
+      <div class="reel-head"><span class="reel-dia">Ter &middot; 25/11</span><span class="badge b-topo">Gente nova</span></div>
+      <h3>POV: descobriu o aluguel</h3>
+      <div class="campo"><div class="campo-label">Como gravar</div><p>C&acirc;mera no rosto do s&oacute;cio fazendo cara de espanto/al&iacute;vio, depois corta pros equipamentos no p&aacute;tio. 7 segundos, m&uacute;sica de trend.</p></div>
+      <div class="campo"><div class="campo-label">Frase na tela</div><br><span class="tela">POV: voc&ecirc; ia gastar R$ 3 mil numa betoneira e descobriu que dava pra alugar</span></div>
+      <div class="campo"><div class="campo-label">Legenda</div><p>O al&iacute;vio tem nome: aluguel. 😅 Salva pra quando a obra come&ccedil;ar. #construcao #barreiras</p></div>
+    </div>
+
+    <div class="reel">
+      <div class="reel-head"><span class="reel-dia">Qua &middot; 26/11</span><span class="badge b-meio">Confian&ccedil;a</span></div>
+      <h3>Bastidor: antes de sair para a entrega</h3>
+      <div class="campo"><div class="campo-label">Como gravar</div><p>30 segundos mostrando a revis&atilde;o do equipamento antes de ir pra obra: ligando a betoneira, conferindo cabo, carregando no caminh&atilde;o. O s&oacute;cio narra por cima.</p></div>
+      <div class="campo"><div class="campo-label">Fala (narra&ccedil;&atilde;o)</div><div class="fala">&ldquo;Antes de qualquer equipamento sair daqui, ele passa por isso: liga, testa, confere. Equipamento que chega na sua obra, chega funcionando &mdash; porque obra parada &eacute; dinheiro indo embora.&rdquo;</div></div>
+      <div class="campo"><div class="campo-label">Fechamento</div><p>&ldquo;Segue a AFL que aqui a gente mostra como funciona por dentro.&rdquo;</p></div>
+    </div>
+
+    <div class="reel">
+      <div class="reel-head"><span class="reel-dia">Qui &middot; 27/11 &mdash; dia da Black</span><span class="badge b-topo">Gente nova</span></div>
+      <h3>Flagrante do dia da Black Friday</h3>
+      <div class="campo"><div class="campo-label">Como gravar</div><p>S&oacute;cio andando pelo p&aacute;tio com o celular na m&atilde;o, como quem comenta o dia. 10 segundos.</p></div>
+      <div class="campo"><div class="campo-label">Frase na tela</div><br><span class="tela">Todo mundo hoje ca&ccedil;ando TV em promo&ccedil;&atilde;o&hellip; e o pedreiro ca&ccedil;ando betoneira 😂</span></div>
+      <div class="campo"><div class="campo-label">Legenda</div><p>Cada um tem a sua Black Friday. A de quem tem obra &eacute; aqui. 🔨 Marca o teu mestre de obras.</p></div>
+    </div>
+
+    <div class="reel">
+      <div class="reel-head"><span class="reel-dia">Sex &middot; 28/11</span><span class="badge b-fundo">Venda</span></div>
+      <h3>A oferta da Black &mdash; s&oacute; at&eacute; domingo</h3>
+      <div class="campo"><div class="campo-label">Como gravar</div><p>Olho na c&acirc;mera, em frente aos equipamentos. 20 segundos, direto.</p></div>
+      <div class="campo"><div class="campo-label">Fala</div><div class="fala">&ldquo;&Uacute;ltimos dias da Black Friday da Obra. Alugou qualquer equipamento at&eacute; domingo, leva uma condi&ccedil;&atilde;o especial que n&atilde;o volta t&atilde;o cedo &mdash; e a gente ainda entrega na sua obra. Chama no WhatsApp, link aqui no perfil. S&oacute; at&eacute; domingo.&rdquo;</div></div>
+      <div class="campo"><div class="campo-label">Frase na tela</div><br><span class="tela">BLACK FRIDAY DA OBRA &middot; S&Oacute; AT&Eacute; DOMINGO</span></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-tag">Stories da semana</div>
+    <div class="section-title">Dia a dia no <em>story</em></div>
+    <p class="section-desc">2 a 3 stories por dia, sempre fechando com a seta para o WhatsApp. Nesta semana, tudo aponta para a Black.</p>
+    <div class="card">
+      <div class="tabela-scroll">
+      <table class="story-tabela">
+        <tr><th>Dia</th><th>O que postar</th></tr>
+        <tr><td><strong>Seg 24</strong></td><td>P&aacute;tio de manh&atilde; + aviso: &ldquo;Essa semana tem Black Friday da Obra. Fica de olho.&rdquo; Enquete: &ldquo;Voc&ecirc; compraria ou alugaria uma betoneira?&rdquo;</td></tr>
+        <tr><td><strong>Ter 25</strong></td><td>Arte da Black Friday (da campanha) + contagem: &ldquo;Faltam 2 dias&rdquo;. &Uacute;ltimo story com seta pro WhatsApp.</td></tr>
+        <tr><td><strong>Qua 26</strong></td><td>Bastidor real: equipamento saindo pra entrega. &ldquo;Mais um saindo. O pr&oacute;ximo pode ser o da sua obra.&rdquo;</td></tr>
+        <tr><td><strong>Qui 27</strong></td><td>&Eacute; HOJE: arte da Black + caixinha: &ldquo;Qual equipamento voc&ecirc; precisa? Responde que a gente te manda a condi&ccedil;&atilde;o.&rdquo;</td></tr>
+        <tr><td><strong>Sex 28</strong></td><td>Print de or&ccedil;amento fechado na Black (sem nome) + &ldquo;ainda d&aacute; tempo, vai at&eacute; domingo&rdquo;.</td></tr>
+        <tr><td><strong>S&aacute;b 29 e Dom 30</strong></td><td>Contagem final: &ldquo;&uacute;ltimo fim de semana da condi&ccedil;&atilde;o especial&rdquo;. Domingo &agrave; noite: &ldquo;acabou &mdash; quem chamou, garantiu&rdquo;.</td></tr>
+      </table>
+      </div>
+    </div>
+    <div class="nota"><strong>Lembrete da semana:</strong> publicar tamb&eacute;m os 3 conte&uacute;dos fixados (v&iacute;deo &ldquo;Quem somos&rdquo;, cat&aacute;logo e prova de entrega) &mdash; eles s&atilde;o a vitrine permanente do perfil enquanto a campanha traz gente nova.</div>
+  </div>
+
+</div>
+</body>
+</html>

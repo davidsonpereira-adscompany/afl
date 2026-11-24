@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Central de criativos de tráfego pago da AFL, organizada mês a mês: artes, roteiros de vídeo e textos dos anúncios.">
+<title>Criativos de Tr&aacute;fego &mdash; AFL | ADS Company</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --laranja: #FF5C00;
+    --preto: #060606;
+    --cinza-card: #141414;
+    --cinza-card-hover: #1A1A1A;
+    --cinza-claro: #888;
+    --cinza-border: rgba(255,255,255,0.06);
+    --branco: #F5F5F5;
+    --verde: #22C55E;
+    --amarelo: #FFC400;
+    --serif: 'Playfair Display', Georgia, serif;
+    --sans: 'Inter', -apple-system, sans-serif;
+  }
+  *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+  body { background: var(--preto); color: var(--branco); font-family: var(--sans); font-size: 15px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  .top-bar { background: rgba(10,10,10,0.92); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border-bottom: 1px solid var(--cinza-border); padding: 14px 32px; position: sticky; top: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; }
+  .top-bar-name { font-family: var(--serif); font-size: 0.95rem; letter-spacing: 0.15em; text-transform: uppercase; color: rgba(255,255,255,0.8); }
+  .top-bar-name em { font-style: italic; color: var(--laranja); }
+  .btn-voltar { display: inline-flex; align-items: center; gap: 8px; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--laranja); text-decoration: none; border: 1px solid rgba(255,92,0,0.25); padding: 8px 18px; border-radius: 20px; transition: all 0.3s; }
+  .btn-voltar:hover { background: var(--laranja); color: #fff; }
+  .hero { padding: 76px 32px 52px; text-align: center; position: relative; overflow: hidden; background: linear-gradient(180deg, #0A0705 0%, var(--preto) 100%); }
+  .hero::before { content: ''; position: absolute; top: -200px; left: 50%; transform: translateX(-50%); width: 800px; height: 800px; background: radial-gradient(circle, rgba(255,92,0,0.06) 0%, transparent 65%); pointer-events: none; }
+  .hero-tag { display: inline-block; font-size: 0.6rem; font-weight: 600; letter-spacing: 0.4em; text-transform: uppercase; color: var(--laranja); margin-bottom: 20px; }
+  .hero h1 { font-family: var(--serif); font-size: clamp(1.8rem, 5vw, 2.8rem); font-weight: 400; line-height: 1.2; margin-bottom: 12px; }
+  .hero h1 em { font-style: italic; color: var(--laranja); }
+  .hero-line { width: 60px; height: 2px; background: var(--laranja); margin: 22px auto; }
+  .hero p { font-size: 0.95rem; color: var(--cinza-claro); font-weight: 300; max-width: 640px; margin: 0 auto; line-height: 1.7; }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 40px 32px 90px; }
+  .mes-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  @media (max-width: 760px) { .mes-grid { grid-template-columns: 1fr; } }
+  .mes-card { background: var(--cinza-card); border: 1px solid var(--cinza-border); border-radius: 16px; padding: 30px; text-decoration: none; color: var(--branco); display: block; transition: all 0.3s; position: relative; overflow: hidden; }
+  .mes-card::before { content: ''; position: absolute; top: 0; left: 0; width: 3px; height: 0; background: var(--laranja); transition: height 0.3s; }
+  .mes-card:hover { background: var(--cinza-card-hover); transform: translateY(-3px); }
+  .mes-card:hover::before { height: 100%; }
+  .mes-tag { font-size: 0.6rem; font-weight: 700; letter-spacing: 0.3em; text-transform: uppercase; color: var(--laranja); }
+  .mes-card h2 { font-family: var(--serif); font-size: 1.5rem; font-weight: 400; margin: 10px 0 10px; }
+  .mes-card h2 em { font-style: italic; color: var(--laranja); }
+  .mes-card p { font-size: 0.88rem; color: #BBB; font-weight: 300; margin-bottom: 18px; }
+  .mes-status { display: inline-block; font-size: 0.62rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; padding: 5px 12px; border-radius: 14px; background: rgba(34,197,94,0.1); color: var(--verde); border: 1px solid rgba(34,197,94,0.2); }
+  .nota { background: rgba(255,196,0,0.07); border: 1px solid rgba(255,196,0,0.2); border-radius: 12px; padding: 16px 20px; margin-top: 26px; font-size: 0.88rem; color: #DDC; font-weight: 300; }
+  .nota strong { color: var(--amarelo); }
+  @media (max-width: 600px) { .wrap { padding: 32px 18px 70px; } .hero { padding: 56px 18px 42px; } .top-bar { padding: 12px 18px; } }
+</style>
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="top-bar-name">AFL &middot; <em>ADS Company</em></div>
+  <a class="btn-voltar" href="../../index.html">&larr; Voltar &agrave; Central</a>
+</div>
+
+<div class="hero">
+  <div class="hero-tag">Tr&aacute;fego Pago &middot; Criativos</div>
+  <h1>Criativos de <em>Tr&aacute;fego</em></h1>
+  <div class="hero-line"></div>
+  <p>Tudo o que vai ao ar nos an&uacute;ncios da AFL, organizado m&ecirc;s a m&ecirc;s: as artes prontas, os roteiros dos v&iacute;deos que os s&oacute;cios gravam e os textos de cada an&uacute;ncio.</p>
+</div>
+
+<div class="wrap">
+  <div class="mes-grid">
+    <a class="mes-card" href="novembro.html">
+      <div class="mes-tag">Novembro 2026</div>
+      <h2>Black Friday <em>da Obra</em></h2>
+      <p>Artes de feed e story prontas, 2 roteiros de v&iacute;deo para os s&oacute;cios e os textos dos an&uacute;ncios &mdash; campanha de 24 a 30/11.</p>
+      <span class="mes-status">Pronto</span>
+    </a>
+    <a class="mes-card" href="dezembro.html">
+      <div class="mes-tag">Dezembro 2026</div>
+      <h2>Papai Noel <em>da Obra</em></h2>
+      <p>Artes natalinas prontas, roteiros da sess&atilde;o de fotos e v&iacute;deos com o s&oacute;cio de Papai Noel e os an&uacute;ncios da virada de ano.</p>
+      <span class="mes-status">Pronto</span>
+    </a>
+  </div>
+  <div class="nota"><strong>Como funciona:</strong> os criativos nascem aqui, o cliente aprova e a ADS coloca no ar conforme o <a href="../planejamento-nov-dez.html" style="color:var(--amarelo)">planejamento de novembro e dezembro</a>. Nenhum an&uacute;ncio sobe sem aprova&ccedil;&atilde;o.</div>
+</div>
+
+</body>
+</html>

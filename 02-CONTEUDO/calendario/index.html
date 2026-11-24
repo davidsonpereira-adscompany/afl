@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Calendário de conteúdo da AFL: a estratégia de Reels (cadência 3-1-1) e Stories explicada, com o plano mês a mês para o cliente gravar e publicar.">
+<title>Calend&aacute;rio de Conte&uacute;do &mdash; AFL | ADS Company</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --laranja: #FF5C00;
+    --preto: #060606;
+    --cinza-card: #141414;
+    --cinza-card-hover: #1A1A1A;
+    --cinza-claro: #888;
+    --cinza-border: rgba(255,255,255,0.06);
+    --branco: #F5F5F5;
+    --verde: #22C55E;
+    --amarelo: #FFC400;
+    --azul: #3B8BFF;
+    --serif: 'Playfair Display', Georgia, serif;
+    --sans: 'Inter', -apple-system, sans-serif;
+  }
+  *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+  body { background: var(--preto); color: var(--branco); font-family: var(--sans); font-size: 15px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  .top-bar { background: rgba(10,10,10,0.92); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border-bottom: 1px solid var(--cinza-border); padding: 14px 32px; position: sticky; top: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; }
+  .top-bar-name { font-family: var(--serif); font-size: 0.95rem; letter-spacing: 0.15em; text-transform: uppercase; color: rgba(255,255,255,0.8); }
+  .top-bar-name em { font-style: italic; color: var(--laranja); }
+  .btn-voltar { display: inline-flex; align-items: center; gap: 8px; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--laranja); text-decoration: none; border: 1px solid rgba(255,92,0,0.25); padding: 8px 18px; border-radius: 20px; transition: all 0.3s; }
+  .btn-voltar:hover { background: var(--laranja); color: #fff; }
+  .hero { padding: 76px 32px 52px; text-align: center; position: relative; overflow: hidden; background: linear-gradient(180deg, #0A0705 0%, var(--preto) 100%); }
+  .hero::before { content: ''; position: absolute; top: -200px; left: 50%; transform: translateX(-50%); width: 800px; height: 800px; background: radial-gradient(circle, rgba(255,92,0,0.06) 0%, transparent 65%); pointer-events: none; }
+  .hero-tag { display: inline-block; font-size: 0.6rem; font-weight: 600; letter-spacing: 0.4em; text-transform: uppercase; color: var(--laranja); margin-bottom: 20px; }
+  .hero h1 { font-family: var(--serif); font-size: clamp(1.8rem, 5vw, 2.8rem); font-weight: 400; line-height: 1.2; margin-bottom: 12px; }
+  .hero h1 em { font-style: italic; color: var(--laranja); }
+  .hero-line { width: 60px; height: 2px; background: var(--laranja); margin: 22px auto; }
+  .hero p { font-size: 0.95rem; color: var(--cinza-claro); font-weight: 300; max-width: 660px; margin: 0 auto; line-height: 1.7; }
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 0 32px 90px; }
+  .section { margin-top: 64px; }
+  .section-tag { font-size: 0.6rem; font-weight: 600; letter-spacing: 0.35em; text-transform: uppercase; color: var(--laranja); margin-bottom: 8px; }
+  .section-title { font-family: var(--serif); font-size: clamp(1.3rem, 3.5vw, 1.8rem); font-weight: 400; }
+  .section-title em { font-style: italic; color: var(--laranja); }
+  .section-desc { color: var(--cinza-claro); font-weight: 300; font-size: 0.92rem; max-width: 740px; margin-top: 10px; }
+  .card { background: var(--cinza-card); border: 1px solid var(--cinza-border); border-radius: 16px; padding: 28px 30px; margin-top: 18px; }
+  .card h3 { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.25em; text-transform: uppercase; color: var(--amarelo); margin-bottom: 14px; }
+  .card p { font-size: 0.9rem; color: #CCC; font-weight: 300; }
+
+  .tipo-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 20px; }
+  @media (max-width: 820px) { .tipo-grid { grid-template-columns: 1fr; } }
+  .tipo-card { background: var(--cinza-card); border: 1px solid var(--cinza-border); border-radius: 14px; padding: 24px; border-top: 3px solid var(--verde); }
+  .tipo-card.meio { border-top-color: var(--azul); }
+  .tipo-card.fundo { border-top-color: var(--amarelo); }
+  .tipo-num { font-family: var(--serif); font-size: 2rem; color: var(--branco); }
+  .tipo-nome { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.25em; text-transform: uppercase; color: var(--verde); margin: 4px 0 10px; }
+  .tipo-card.meio .tipo-nome { color: var(--azul); }
+  .tipo-card.fundo .tipo-nome { color: var(--amarelo); }
+  .tipo-card h4 { font-size: 1rem; font-weight: 600; margin-bottom: 8px; }
+  .tipo-card p { font-size: 0.85rem; color: #BBB; font-weight: 300; }
+
+  .ordem { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin-top: 22px; }
+  .ordem-pill { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em; padding: 9px 18px; border-radius: 18px; border: 1px solid; }
+  .p-topo { color: var(--verde); border-color: rgba(34,197,94,0.4); background: rgba(34,197,94,0.08); }
+  .p-meio { color: var(--azul); border-color: rgba(59,139,255,0.4); background: rgba(59,139,255,0.08); }
+  .p-fundo { color: var(--amarelo); border-color: rgba(255,196,0,0.4); background: rgba(255,196,0,0.08); }
+
+  .check-list { list-style: none; margin-top: 6px; }
+  .check-list li { padding: 9px 0 9px 28px; position: relative; font-size: 0.9rem; color: #CCC; font-weight: 300; border-bottom: 1px solid var(--cinza-border); }
+  .check-list li:last-child { border-bottom: none; }
+  .check-list li::before { content: '✓'; position: absolute; left: 0; color: var(--verde); font-weight: 700; }
+  .check-list li strong { color: var(--branco); font-weight: 600; }
+
+  .mes-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 22px; }
+  @media (max-width: 760px) { .mes-grid { grid-template-columns: 1fr; } }
+  .mes-card { background: var(--cinza-card); border: 1px solid var(--cinza-border); border-radius: 16px; padding: 30px; text-decoration: none; color: var(--branco); display: block; transition: all 0.3s; position: relative; overflow: hidden; }
+  .mes-card::before { content: ''; position: absolute; top: 0; left: 0; width: 3px; height: 0; background: var(--laranja); transition: height 0.3s; }
+  .mes-card:hover { background: var(--cinza-card-hover); transform: translateY(-3px); }
+  .mes-card:hover::before { height: 100%; }
+  .mes-tag { font-size: 0.6rem; font-weight: 700; letter-spacing: 0.3em; text-transform: uppercase; color: var(--laranja); }
+  .mes-card h2 { font-family: var(--serif); font-size: 1.5rem; font-weight: 400; margin: 10px 0 10px; }
+  .mes-card h2 em { font-style: italic; color: var(--laranja); }
+  .mes-card p { font-size: 0.88rem; color: #BBB; font-weight: 300; margin-bottom: 18px; }
+  .mes-status { display: inline-block; font-size: 0.62rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; padding: 5px 12px; border-radius: 14px; background: rgba(34,197,94,0.1); color: var(--verde); border: 1px solid rgba(34,197,94,0.2); }
+
+  .nota { background: rgba(255,196,0,0.07); border: 1px solid rgba(255,196,0,0.2); border-radius: 12px; padding: 16px 20px; margin-top: 18px; font-size: 0.88rem; color: #DDC; font-weight: 300; }
+  .nota strong { color: var(--amarelo); }
+  @media (max-width: 600px) { .wrap { padding: 0 18px 70px; } .hero { padding: 56px 18px 42px; } .card { padding: 20px 18px; } .top-bar { padding: 12px 18px; } }
+</style>
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="top-bar-name">AFL &middot; <em>ADS Company</em></div>
+  <a class="btn-voltar" href="../../index.html">&larr; Voltar &agrave; Central</a>
+</div>
+
+<div class="hero">
+  <div class="hero-tag">Conte&uacute;do Org&acirc;nico &middot; Instagram</div>
+  <h1>Calend&aacute;rio de <em>Conte&uacute;do</em></h1>
+  <div class="hero-line"></div>
+  <p>Antes do calend&aacute;rio, a estrat&eacute;gia: por que cada v&iacute;deo existe, em que ordem publicar e como gravar. Depois, o plano m&ecirc;s a m&ecirc;s &mdash; cada conte&uacute;do j&aacute; vem com gancho, roteiro e chamado. &Eacute; s&oacute; seguir.</p>
+</div>
+
+<div class="wrap">
+
+  <!-- ESTRATEGIA REELS -->
+  <div class="section">
+    <div class="section-tag">A estrat&eacute;gia &middot; Parte 1</div>
+    <div class="section-title">Reels: a regra <em>3-1-1</em></div>
+    <p class="section-desc">A cada 5 v&iacute;deos publicados, a distribui&ccedil;&atilde;o &eacute; sempre a mesma: 3 para alcan&ccedil;ar gente nova, 1 para apresentar a empresa e 1 para vender. A maioria dos perfis de empresa morre porque s&oacute; publica oferta (ningu&eacute;m novo chega) ou s&oacute; publica v&iacute;deo engra&ccedil;ado (muita visualiza&ccedil;&atilde;o, nenhuma venda). O 3-1-1 faz as duas coisas ao mesmo tempo.</p>
+
+    <div class="tipo-grid">
+      <div class="tipo-card">
+        <div class="tipo-num">3&times;</div>
+        <div class="tipo-nome">Encher a sala</div>
+        <h4>V&iacute;deos para gente nova</h4>
+        <p>Curtos (5 a 15s), com humor ou situa&ccedil;&atilde;o que todo mundo que tem obra reconhece. N&atilde;o vendem nada &mdash; fazem a pessoa parar o dedo, rir e marcar um amigo. &Eacute; assim que o perfil alcan&ccedil;a quem ainda n&atilde;o conhece a AFL.</p>
+      </div>
+      <div class="tipo-card meio">
+        <div class="tipo-num">1&times;</div>
+        <div class="tipo-nome">Apresentar a empresa</div>
+        <h4>V&iacute;deo de confian&ccedil;a</h4>
+        <p>20 a 45s mostrando o real: bastidor, entrega acontecendo, d&uacute;vida de cliente respondida. Quem chegou pelo v&iacute;deo engra&ccedil;ado decide aqui se confia na AFL.</p>
+      </div>
+      <div class="tipo-card fundo">
+        <div class="tipo-num">1&times;</div>
+        <div class="tipo-nome">Passar o cart&atilde;o</div>
+        <h4>V&iacute;deo que vende</h4>
+        <p>15 a 30s com UMA oferta e UM chamado: &ldquo;chama no WhatsApp&rdquo;. Fala com quem j&aacute; assistiu os outros e s&oacute; precisa de um empurr&atilde;o.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>A ordem dentro da semana</h3>
+      <div class="ordem">
+        <span class="ordem-pill p-topo">1 &middot; GENTE NOVA</span>
+        <span class="ordem-pill p-topo">2 &middot; GENTE NOVA</span>
+        <span class="ordem-pill p-meio">3 &middot; CONFIAN&Ccedil;A</span>
+        <span class="ordem-pill p-topo">4 &middot; GENTE NOVA</span>
+        <span class="ordem-pill p-fundo">5 &middot; VENDA</span>
+      </div>
+      <p style="text-align:center; margin-top:16px; font-size:0.85rem; color:var(--cinza-claro); font-weight:300;">Os primeiros v&iacute;deos enchem a sala, o do meio apresenta a empresa e o &uacute;ltimo colhe &mdash; quando o perfil j&aacute; est&aacute; aquecido. Ritmo ideal: 5 v&iacute;deos por semana. Se s&oacute; der 3, a ordem continua valendo (o ciclo fecha em 10 dias).</p>
+    </div>
+
+    <div class="card">
+      <h3>Todo v&iacute;deo tem 3 blocos</h3>
+      <ul class="check-list">
+        <li><strong>Gancho (0 a 3 segundos):</strong> a frase ou cena que faz parar o dedo. Sem &ldquo;oi gente, tudo bem?&rdquo; &mdash; come&ccedil;a dentro do assunto. O gancho &eacute; 70% do resultado.</li>
+        <li><strong>Desenvolvimento:</strong> entregar o que o gancho prometeu, sem enrola&ccedil;&atilde;o.</li>
+        <li><strong>Fechamento com dire&ccedil;&atilde;o:</strong> todo v&iacute;deo termina apontando para algo &mdash; &ldquo;marca aquele amigo&rdquo;, &ldquo;salva pra n&atilde;o esquecer&rdquo; ou, no v&iacute;deo de venda, &ldquo;chama no WhatsApp&rdquo;.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Regras de grava&ccedil;&atilde;o (celular resolve tudo)</h3>
+      <ul class="check-list">
+        <li>Celular na vertical, sempre. Luz de frente (nunca de costas para o sol).</li>
+        <li>Frase grande na tela em todo v&iacute;deo &mdash; 80% assiste sem som.</li>
+        <li>Legenda autom&aacute;tica ativada em todo v&iacute;deo com fala.</li>
+        <li><strong>Gravar em lote:</strong> separar 1&ndash;2 horas por semana e gravar os 5 v&iacute;deos de uma vez. Trocar a camisa entre um e outro d&aacute; sensa&ccedil;&atilde;o de dias diferentes.</li>
+        <li>Sem perfeccionismo: v&iacute;deo simples e verdadeiro aparece mais que produ&ccedil;&atilde;o engessada.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ESTRATEGIA STORIES -->
+  <div class="section">
+    <div class="section-tag">A estrat&eacute;gia &middot; Parte 2</div>
+    <div class="section-title">Stories: a <em>conversa diária</em></div>
+    <p class="section-desc">O Reels alcan&ccedil;a gente nova; o story conversa com quem j&aacute; segue. &Eacute; nele que o seguidor vira or&ccedil;amento. A regra &eacute; simples: 2 a 4 stories por dia &uacute;til, e pelo menos um por dia termina apontando para o WhatsApp.</p>
+    <div class="card">
+      <h3>O card&aacute;pio da semana (repete toda semana)</h3>
+      <ul class="check-list">
+        <li><strong>Segunda &mdash; a semana come&ccedil;ou:</strong> p&aacute;tio de manh&atilde;, equipamentos sendo carregados. &ldquo;Semana come&ccedil;ando: o que a sua obra precisa?&rdquo;</li>
+        <li><strong>Ter&ccedil;a &mdash; equipamento do dia:</strong> um equipamento em destaque, para que serve, em uma frase. Com a figurinha de enquete: &ldquo;Voc&ecirc; j&aacute; precisou de um desses?&rdquo;</li>
+        <li><strong>Quarta &mdash; entrega acontecendo:</strong> o caminh&atilde;o saindo ou chegando em obra. Prova de que a entrega &eacute; real.</li>
+        <li><strong>Quinta &mdash; caixinha de perguntas:</strong> &ldquo;Qual sua d&uacute;vida sobre alugar equipamento?&rdquo; As respostas viram conte&uacute;do da semana seguinte.</li>
+        <li><strong>Sexta &mdash; fechamento da semana:</strong> print de or&ccedil;amento fechado (sem nome) ou equipamento voltando. &ldquo;Mais uma obra andando. A sua &eacute; a pr&oacute;xima? Chama no WhatsApp.&rdquo;</li>
+        <li><strong>Todo dia:</strong> o &uacute;ltimo story do dia sempre com o link ou a seta para o WhatsApp.</li>
+      </ul>
+    </div>
+    <div class="nota"><strong>Por que assim:</strong> story n&atilde;o precisa de produ&ccedil;&atilde;o &mdash; precisa de constância. Quem v&ecirc; a AFL trabalhando todo dia lembra da AFL no dia em que a obra come&ccedil;a. E a enquete e a caixinha fazem o Instagram entregar o perfil para mais gente.</div>
+  </div>
+
+  <!-- MESES -->
+  <div class="section">
+    <div class="section-tag">O plano</div>
+    <div class="section-title">Calend&aacute;rio <em>m&ecirc;s a m&ecirc;s</em></div>
+    <div class="mes-grid">
+      <a class="mes-card" href="novembro.html">
+        <div class="mes-tag">Novembro 2026 &middot; 24 a 30</div>
+        <h2>Semana da <em>Black Friday</em></h2>
+        <p>Um ciclo completo de 5 v&iacute;deos no clima da Black Friday da Obra + os stories da semana, dia a dia.</p>
+        <span class="mes-status">Pronto para gravar</span>
+      </a>
+      <a class="mes-card" href="dezembro.html">
+        <div class="mes-tag">Dezembro 2026 &middot; m&ecirc;s completo</div>
+        <h2>Natal e <em>fim de ano</em></h2>
+        <p>4 ciclos semanais: reta final de obra, Papai Noel da Obra, corrida do Natal e virada de ano &mdash; 20 v&iacute;deos com roteiro.</p>
+        <span class="mes-status">Pronto para gravar</span>
+      </a>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

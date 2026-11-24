@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Criativos da campanha Black Friday da Obra: artes de feed e story, roteiros de vídeo e textos dos anúncios da AFL.">
+<title>Criativos Novembro &mdash; Black Friday | AFL</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --laranja: #FF5C00;
+    --preto: #060606;
+    --cinza-card: #141414;
+    --cinza-claro: #888;
+    --cinza-border: rgba(255,255,255,0.06);
+    --branco: #F5F5F5;
+    --verde: #22C55E;
+    --amarelo: #FFC400;
+    --vermelho: #EF4444;
+    --serif: 'Playfair Display', Georgia, serif;
+    --sans: 'Inter', -apple-system, sans-serif;
+  }
+  *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+  body { background: var(--preto); color: var(--branco); font-family: var(--sans); font-size: 15px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  .top-bar { background: rgba(10,10,10,0.92); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border-bottom: 1px solid var(--cinza-border); padding: 14px 32px; position: sticky; top: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; }
+  .top-bar-name { font-family: var(--serif); font-size: 0.95rem; letter-spacing: 0.15em; text-transform: uppercase; color: rgba(255,255,255,0.8); }
+  .top-bar-name em { font-style: italic; color: var(--laranja); }
+  .btn-voltar { display: inline-flex; align-items: center; gap: 8px; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--laranja); text-decoration: none; border: 1px solid rgba(255,92,0,0.25); padding: 8px 18px; border-radius: 20px; transition: all 0.3s; }
+  .btn-voltar:hover { background: var(--laranja); color: #fff; }
+  .hero { padding: 76px 32px 52px; text-align: center; position: relative; overflow: hidden; background: linear-gradient(180deg, #0A0705 0%, var(--preto) 100%); }
+  .hero-tag { display: inline-block; font-size: 0.6rem; font-weight: 600; letter-spacing: 0.4em; text-transform: uppercase; color: var(--laranja); margin-bottom: 20px; }
+  .hero h1 { font-family: var(--serif); font-size: clamp(1.8rem, 5vw, 2.6rem); font-weight: 400; line-height: 1.2; margin-bottom: 12px; }
+  .hero h1 em { font-style: italic; color: var(--laranja); }
+  .hero-line { width: 60px; height: 2px; background: var(--laranja); margin: 22px auto; }
+  .hero p { font-size: 0.95rem; color: var(--cinza-claro); font-weight: 300; max-width: 640px; margin: 0 auto; line-height: 1.7; }
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 0 32px 90px; }
+  .section { margin-top: 64px; }
+  .section-tag { font-size: 0.6rem; font-weight: 600; letter-spacing: 0.35em; text-transform: uppercase; color: var(--laranja); margin-bottom: 8px; }
+  .section-title { font-family: var(--serif); font-size: clamp(1.3rem, 3.5vw, 1.8rem); font-weight: 400; }
+  .section-title em { font-style: italic; color: var(--laranja); }
+  .section-desc { color: var(--cinza-claro); font-weight: 300; font-size: 0.92rem; max-width: 720px; margin-top: 10px; }
+  .card { background: var(--cinza-card); border: 1px solid var(--cinza-border); border-radius: 16px; padding: 28px 30px; margin-top: 18px; }
+  .card h3 { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.25em; text-transform: uppercase; color: var(--amarelo); margin-bottom: 14px; }
+  .artes-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 22px; }
+  @media (max-width: 720px) { .artes-grid { grid-template-columns: 1fr; } }
+  .arte-card { background: var(--cinza-card); border: 1px solid var(--cinza-border); border-radius: 14px; overflow: hidden; text-align: center; }
+  .arte-card img { width: 100%; max-width: 320px; display: block; margin: 20px auto 0; border-radius: 10px; background: #0D0D10; }
+  .arte-info { padding: 16px 16px 20px; }
+  .arte-name { font-size: 0.9rem; font-weight: 600; margin-bottom: 4px; }
+  .arte-sub { font-size: 0.75rem; color: var(--cinza-claro); font-weight: 300; margin-bottom: 12px; }
+  .btn-baixar { display: inline-block; background: var(--amarelo); color: #0A0A0C; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; text-decoration: none; padding: 9px 20px; border-radius: 18px; transition: all 0.25s; }
+  .btn-baixar:hover { background: #FFD84D; }
+  .cena { display: grid; grid-template-columns: 100px 1fr; gap: 18px; padding: 16px 0; border-bottom: 1px solid var(--cinza-border); }
+  .cena:last-child { border-bottom: none; }
+  .cena-tempo { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.1em; color: var(--laranja); text-transform: uppercase; padding-top: 3px; }
+  .cena-body p { font-size: 0.88rem; color: #BBB; font-weight: 300; }
+  .fala { background: #0D0D10; border-left: 3px solid var(--amarelo); border-radius: 0 10px 10px 0; padding: 12px 16px; margin-top: 8px; font-size: 0.92rem; font-style: italic; color: var(--branco); }
+  .copy-box { background: #0D0D10; border: 1px dashed rgba(255,196,0,0.35); border-radius: 12px; padding: 18px 20px; margin-top: 14px; font-size: 0.92rem; color: #DDD; white-space: pre-line; font-weight: 300; }
+  .copy-label { font-size: 0.62rem; font-weight: 700; letter-spacing: 0.3em; text-transform: uppercase; color: var(--amarelo); margin-top: 18px; }
+  .nota { background: rgba(255,196,0,0.07); border: 1px solid rgba(255,196,0,0.2); border-radius: 12px; padding: 16px 20px; margin-top: 18px; font-size: 0.88rem; color: #DDC; font-weight: 300; }
+  .nota strong { color: var(--amarelo); }
+  .nota-red { background: rgba(239,68,68,0.07); border-color: rgba(239,68,68,0.25); }
+  .nota-red strong { color: var(--vermelho); }
+  @media (max-width: 600px) { .wrap { padding: 0 18px 70px; } .hero { padding: 56px 18px 42px; } .card { padding: 20px 18px; } .cena { grid-template-columns: 1fr; gap: 4px; } .top-bar { padding: 12px 18px; } }
+</style>
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="top-bar-name">AFL &middot; <em>ADS Company</em></div>
+  <a class="btn-voltar" href="index.html">&larr; Criativos de Tr&aacute;fego</a>
+</div>
+
+<div class="hero">
+  <div class="hero-tag">Novembro &middot; Campanha 24 a 30/11</div>
+  <h1>Black Friday <em>da Obra</em></h1>
+  <div class="hero-line"></div>
+  <p>O pacote completo da campanha: duas artes prontas, dois roteiros de v&iacute;deo para os s&oacute;cios gravarem e os textos dos an&uacute;ncios. Nenhuma arte menciona pre&ccedil;o &mdash; a condi&ccedil;&atilde;o especial &eacute; revelada na conversa do WhatsApp.</p>
+</div>
+
+<div class="wrap">
+
+  <div class="section">
+    <div class="section-tag">Parte 1</div>
+    <div class="section-title">Artes <em>prontas</em></div>
+    <p class="section-desc">Formato de feed (1080&times;1350) e de story (1080&times;1920). Sem pre&ccedil;o e sem porcentagem: o an&uacute;ncio vende a condi&ccedil;&atilde;o especial e a urg&ecirc;ncia, e o valor aparece s&oacute; na conversa.</p>
+    <div class="artes-grid">
+      <div class="arte-card">
+        <img src="img/black-friday-feed-thumb.jpg" alt="Arte Black Friday formato feed" width="300" height="375" loading="lazy">
+        <div class="arte-info">
+          <div class="arte-name">Black Friday &mdash; Feed</div>
+          <div class="arte-sub">1080&times;1350 &middot; feed e carrossel</div>
+          <a class="btn-baixar" href="img/black-friday-feed.jpg" download="afl-black-friday-feed.jpg">Baixar</a>
+        </div>
+      </div>
+      <div class="arte-card">
+        <img src="img/black-friday-story-thumb.jpg" alt="Arte Black Friday formato story" width="300" height="534" loading="lazy">
+        <div class="arte-info">
+          <div class="arte-name">Black Friday &mdash; Story</div>
+          <div class="arte-sub">1080&times;1920 &middot; stories e an&uacute;ncio vertical</div>
+          <a class="btn-baixar" href="img/black-friday-story.jpg" download="afl-black-friday-story.jpg">Baixar</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-tag">Parte 2 &middot; Os s&oacute;cios gravam</div>
+    <div class="section-title">Roteiro de v&iacute;deo 1 &mdash; <em>a oferta</em></div>
+    <p class="section-desc">15 segundos, vertical, no p&aacute;tio da loja. An&uacute;ncio com gente de verdade costuma custar menos e vender mais que arte parada. Gravar 3 vezes e mandar a melhor.</p>
+    <div class="card">
+      <div class="cena">
+        <div class="cena-tempo">0&ndash;3s</div>
+        <div class="cena-body">
+          <p>Olhando para a c&acirc;mera, direto ao ponto:</p>
+          <div class="fala">&ldquo;Black Friday aqui na AFL &eacute; s&oacute; essa semana &mdash; e &eacute; pra quem tem obra.&rdquo;</div>
+        </div>
+      </div>
+      <div class="cena">
+        <div class="cena-tempo">3&ndash;10s</div>
+        <div class="cena-body">
+          <p>Andando pelo p&aacute;tio, mostrando os equipamentos:</p>
+          <div class="fala">&ldquo;Betoneira, andaime, balancim, martelete&hellip; alugou essa semana, leva uma condi&ccedil;&atilde;o especial que n&atilde;o volta t&atilde;o cedo.&rdquo;</div>
+        </div>
+      </div>
+      <div class="cena">
+        <div class="cena-tempo">10&ndash;15s</div>
+        <div class="cena-body">
+          <p>Fecha olhando para a c&acirc;mera:</p>
+          <div class="fala">&ldquo;Chama no WhatsApp agora e pergunta a condi&ccedil;&atilde;o da Black. S&oacute; at&eacute; domingo.&rdquo;</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-tag">Parte 2 &middot; Os s&oacute;cios gravam</div>
+    <div class="section-title">Roteiro de v&iacute;deo 2 &mdash; <em>n&atilde;o compre</em></div>
+    <p class="section-desc">O contraponto da Black Friday: enquanto todo mundo anuncia desconto para COMPRAR, a AFL mostra que alugar sai mais barato ainda.</p>
+    <div class="card">
+      <div class="cena">
+        <div class="cena-tempo">0&ndash;3s</div>
+        <div class="cena-body">
+          <p>Olhando para a c&acirc;mera, tom de conversa:</p>
+          <div class="fala">&ldquo;Antes de comprar ferramenta nessa Black Friday, faz uma conta comigo.&rdquo;</div>
+        </div>
+      </div>
+      <div class="cena">
+        <div class="cena-tempo">3&ndash;11s</div>
+        <div class="cena-body">
+          <p>Ao lado de uma betoneira:</p>
+          <div class="fala">&ldquo;Uma betoneira nova custa o pre&ccedil;o de meses de obra. Aqui voc&ecirc; usa ela s&oacute; nos dias que precisa, devolve e pronto &mdash; sem manuten&ccedil;&atilde;o, sem guardar, sem dor de cabe&ccedil;a.&rdquo;</div>
+        </div>
+      </div>
+      <div class="cena">
+        <div class="cena-tempo">11&ndash;15s</div>
+        <div class="cena-body">
+          <p>Fecha com a urg&ecirc;ncia:</p>
+          <div class="fala">&ldquo;E nessa semana tem condi&ccedil;&atilde;o especial de Black Friday. Chama no WhatsApp antes que acabe.&rdquo;</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-tag">Parte 3</div>
+    <div class="section-title">Textos dos <em>an&uacute;ncios</em></div>
+    <div class="card">
+      <div class="copy-label" style="margin-top:0">Texto principal</div>
+      <div class="copy-box">🔨 BLACK FRIDAY DA OBRA &mdash; s&oacute; at&eacute; domingo (30/11)
+
+Enquanto todo mundo compra o que n&atilde;o precisa, quem tem obra faz neg&oacute;cio de verdade: alugando o equipamento em vez de comprar.
+
+Betoneira, andaime, balancim, martelete e muito mais &mdash; com condi&ccedil;&atilde;o especial de Black Friday e entrega na sua obra.
+
+💬 Chama no WhatsApp e pergunta a condi&ccedil;&atilde;o antes que acabe.</div>
+      <div class="copy-label">T&iacute;tulo</div>
+      <div class="copy-box">Black Friday da Obra &mdash; condi&ccedil;&atilde;o especial s&oacute; at&eacute; domingo</div>
+      <div class="copy-label">Mensagem autom&aacute;tica do WhatsApp (quem clica j&aacute; chega assim)</div>
+      <div class="copy-box">Oi! Quero saber a condi&ccedil;&atilde;o especial da Black Friday da Obra. 🔨</div>
+    </div>
+    <div class="nota"><strong>Por que sem pre&ccedil;o na arte:</strong> a condi&ccedil;&atilde;o fica para a conversa &mdash; isso gera mais mensagens no WhatsApp (que &eacute; o objetivo da campanha) e d&aacute; liberdade para ajustar a oferta sem refazer arte.</div>
+    <div class="nota nota-red"><strong>Prazo:</strong> campanha entra no ar dia 24/11 assim que o cliente escolher a oferta (op&ccedil;&otilde;es A, B e C no <a href="../planejamento-nov-dez.html" style="color:var(--vermelho)">planejamento</a>) e confirmar a verba.</div>
+  </div>
+
+</div>
+</body>
+</html>

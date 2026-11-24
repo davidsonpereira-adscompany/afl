@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Calendário de conteúdo da AFL para dezembro: 4 ciclos semanais de Reels com roteiro pronto (Natal, Papai Noel da Obra e virada de ano) e a rotina de stories.">
+<title>Calend&aacute;rio Dezembro &mdash; AFL | ADS Company</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --laranja: #FF5C00;
+    --preto: #060606;
+    --cinza-card: #141414;
+    --cinza-claro: #888;
+    --cinza-border: rgba(255,255,255,0.06);
+    --branco: #F5F5F5;
+    --verde: #22C55E;
+    --amarelo: #FFC400;
+    --azul: #3B8BFF;
+    --serif: 'Playfair Display', Georgia, serif;
+    --sans: 'Inter', -apple-system, sans-serif;
+  }
+  *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+  body { background: var(--preto); color: var(--branco); font-family: var(--sans); font-size: 15px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  .top-bar { background: rgba(10,10,10,0.92); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border-bottom: 1px solid var(--cinza-border); padding: 14px 32px; position: sticky; top: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; }
+  .top-bar-name { font-family: var(--serif); font-size: 0.95rem; letter-spacing: 0.15em; text-transform: uppercase; color: rgba(255,255,255,0.8); }
+  .top-bar-name em { font-style: italic; color: var(--laranja); }
+  .btn-voltar { display: inline-flex; align-items: center; gap: 8px; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--laranja); text-decoration: none; border: 1px solid rgba(255,92,0,0.25); padding: 8px 18px; border-radius: 20px; transition: all 0.3s; }
+  .btn-voltar:hover { background: var(--laranja); color: #fff; }
+  .hero { padding: 76px 32px 52px; text-align: center; background: linear-gradient(180deg, #0A0705 0%, var(--preto) 100%); }
+  .hero-tag { display: inline-block; font-size: 0.6rem; font-weight: 600; letter-spacing: 0.4em; text-transform: uppercase; color: var(--laranja); margin-bottom: 20px; }
+  .hero h1 { font-family: var(--serif); font-size: clamp(1.8rem, 5vw, 2.6rem); font-weight: 400; line-height: 1.2; margin-bottom: 12px; }
+  .hero h1 em { font-style: italic; color: var(--laranja); }
+  .hero-line { width: 60px; height: 2px; background: var(--laranja); margin: 22px auto; }
+  .hero p { font-size: 0.95rem; color: var(--cinza-claro); font-weight: 300; max-width: 660px; margin: 0 auto; line-height: 1.7; }
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 0 32px 90px; }
+  .section { margin-top: 64px; }
+  .section-tag { font-size: 0.6rem; font-weight: 600; letter-spacing: 0.35em; text-transform: uppercase; color: var(--laranja); margin-bottom: 8px; }
+  .section-title { font-family: var(--serif); font-size: clamp(1.3rem, 3.5vw, 1.8rem); font-weight: 400; }
+  .section-title em { font-style: italic; color: var(--laranja); }
+  .section-desc { color: var(--cinza-claro); font-weight: 300; font-size: 0.92rem; max-width: 740px; margin-top: 10px; }
+
+  .reel { background: var(--cinza-card); border: 1px solid var(--cinza-border); border-radius: 14px; padding: 22px 24px; margin-top: 16px; }
+  .reel-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }
+  .reel-dia { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--branco); background: rgba(255,92,0,0.15); border: 1px solid rgba(255,92,0,0.4); border-radius: 14px; padding: 4px 12px; }
+  .badge { font-size: 0.6rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; border-radius: 14px; padding: 4px 12px; border: 1px solid; }
+  .b-topo { color: var(--verde); border-color: rgba(34,197,94,0.4); background: rgba(34,197,94,0.08); }
+  .b-meio { color: var(--azul); border-color: rgba(59,139,255,0.4); background: rgba(59,139,255,0.08); }
+  .b-fundo { color: var(--amarelo); border-color: rgba(255,196,0,0.4); background: rgba(255,196,0,0.08); }
+  .reel h4 { font-family: var(--serif); font-size: 1.08rem; font-weight: 400; margin-bottom: 8px; }
+  .reel p { font-size: 0.87rem; color: #BBB; font-weight: 300; }
+  .tela { display: inline-block; background: #0D0D10; border: 1px solid rgba(255,255,255,0.12); border-radius: 8px; padding: 7px 13px; font-size: 0.86rem; font-weight: 600; margin-top: 8px; color: var(--branco); }
+  .fala { background: #0D0D10; border-left: 3px solid var(--amarelo); border-radius: 0 10px 10px 0; padding: 11px 15px; margin-top: 8px; font-size: 0.9rem; font-style: italic; color: var(--branco); }
+
+  .card { background: var(--cinza-card); border: 1px solid var(--cinza-border); border-radius: 16px; padding: 28px 30px; margin-top: 18px; }
+  .story-tabela { width: 100%; border-collapse: collapse; }
+  .story-tabela th { font-size: 0.62rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--cinza-claro); text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--cinza-border); }
+  .story-tabela td { font-size: 0.88rem; font-weight: 300; color: #DDD; padding: 12px 14px; border-bottom: 1px solid var(--cinza-border); vertical-align: top; }
+  .story-tabela tr:last-child td { border-bottom: none; }
+  .story-tabela td strong { color: var(--amarelo); font-weight: 600; }
+  .tabela-scroll { overflow-x: auto; }
+  .nota { background: rgba(255,196,0,0.07); border: 1px solid rgba(255,196,0,0.2); border-radius: 12px; padding: 16px 20px; margin-top: 18px; font-size: 0.88rem; color: #DDC; font-weight: 300; }
+  .nota strong { color: var(--amarelo); }
+  @media (max-width: 600px) { .wrap { padding: 0 18px 70px; } .hero { padding: 56px 18px 42px; } .reel, .card { padding: 18px 16px; } .top-bar { padding: 12px 18px; } }
+</style>
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="top-bar-name">AFL &middot; <em>ADS Company</em></div>
+  <a class="btn-voltar" href="index.html">&larr; Calend&aacute;rio de Conte&uacute;do</a>
+</div>
+
+<div class="hero">
+  <div class="hero-tag">Dezembro &middot; m&ecirc;s completo</div>
+  <h1>Natal e <em>fim de ano</em></h1>
+  <div class="hero-line"></div>
+  <p>Quatro ciclos semanais no ritmo 3-1-1 &mdash; 20 v&iacute;deos com gancho, roteiro e frase de tela prontos. O m&ecirc;s inteiro conversa com a mesma ideia da campanha paga: <strong style="color:#F5F5F5">casa pronta para o Natal</strong>.</p>
+</div>
+
+<div class="wrap">
+
+  <!-- SEMANA 1 -->
+  <div class="section">
+    <div class="section-tag">Semana 1 &middot; 01 a 05/12</div>
+    <div class="section-title">A reta final <em>come&ccedil;ou</em></div>
+    <p class="section-desc">Tema da semana: faltam 24 dias para o Natal &mdash; e o Papai Noel da Obra chegou.</p>
+
+    <div class="reel">
+      <div class="reel-head"><span class="reel-dia">Seg 01</span><span class="badge b-topo">Gente nova</span></div>
+      <h4>Dezembro chegou</h4>
+      <p>S&oacute;cio olhando pro calend&aacute;rio na parede (ou celular), cara de espanto. Frase na tela:</p>
+      <span class="tela">Se a sua obra &ldquo;termina esse ano&rdquo;, voc&ecirc; tem 24 dias. S&oacute; falando. 😅</span>
+      <p style="margin-top:8px">Legenda: &ldquo;Marca quem prometeu que a casa ficava pronta em 2026.&rdquo;</p>
+    </div>
+    <div class="reel">
+      <div class="reel-head"><span class="reel-dia">Ter 02</span><span class="badge b-topo">Gente nova</span></div>
+      <h4>Estreia do Papai Noel da Obra 🎅</h4>
+      <p>O v&iacute;deo 1 da sess&atilde;o do Papai Noel (descarregando a betoneira do caminh&atilde;o). O mesmo v&iacute;deo da campanha paga &mdash; no perfil ele roda de gra&ccedil;a.</p>
+      <span class="tela">Esse ano o presente n&atilde;o cabe embaixo da &aacute;rvore.</span>
+    </div>
+    <div class="reel">
+      <div class="reel-head"><span class="reel-dia">Qua 03</span><span class="badge b-meio">Confian&ccedil;a</span></div>
+      <h4>Bastidor: o dia mais cheio do ano</h4>
+      <p>Cortes r&aacute;pidos do movimento de dezembro: caminh&atilde;o carregando, equipamento saindo, telefone tocando. Narra&ccedil;&atilde;o:</p>
+      <div class="fala">&ldquo;Dezembro aqui &eacute; assim: todo mundo correndo pra entregar a casa antes do Natal. Se a sua obra t&aacute; nessa corrida, a gente entrega o equipamento no mesmo dia.&rdquo;</div>
+    </div>
+    <div class="reel">
+      <div class="reel-head"><span class="reel-dia">Qui 04</span><span class="badge b-topo">Gente nova</span></div>
+      <h4>POV: a fam&iacute;lia confirmou</h4>
+      <p>S&oacute;cio olhando pro celular, cara de desespero c&ocirc;mico. Frase na tela:</p>
+      <span class="tela">POV: a fam&iacute;lia confirmou que vem passar o Natal&hellip; e o banheiro t&aacute; sem piso</span>
+      <p style="margin-top:8px">Legenda: &ldquo;Calma. D&aacute; tempo. Marca quem t&aacute; nessa situa&ccedil;&atilde;o. 😂&rdquo;</p>
+    </div>
+    <div class="reel">
+      <div class="reel-head"><span class="reel-dia">Sex 05</span><span class="badge b-fundo">Venda</span></div>
+      <h4>Oferta: casa pronta para o Natal</h4>
+      <div class="fala">&ldquo;Quer a casa pronta antes da fam&iacute;lia chegar? Betoneira, andaime, martelete &mdash; voc&ecirc; aluga hoje e recebe hoje na obra. Chama no WhatsApp, link no perfil. Dezembro n&atilde;o espera.&rdquo;</div>
+    </div>
+  </div>
+
+  <!-- SEMANA 2 -->
+  <div class="section">
+    <div class="section-tag">Semana 2 &middot; 08 a 12/12</div>
+    <div class="section-title">Alugar <em>&times;</em> comprar</div>
+    <p class="section-desc">Tema da semana: a conta que convence &mdash; por que alugar ganha de comprar.</p>
+
+    <div class="reel">
+      <div class="reel-head"><span class="reel-dia">Seg 08</span><span class="badge b-topo">Gente nova</span></div>
+      <h4>Flagrante: a ferramenta parada</h4>
+      <p>Cena encenada: uma ferramenta coberta de poeira num canto. Frase na tela:</p>
+      <span class="tela">A betoneira que o vizinho comprou em 2023 e usou 6 dias. 🪦</span>
+      <p style="margin-top:8px">Legenda: &ldquo;Homenagem &agrave;s ferramentas que dormem. Marca o dono de uma dessas.&rdquo;</p>
+    </div>
+    <div class="reel">
+      <div class="reel-head"><span class="reel-dia">Ter 09</span><span class="badge b-topo">Gente nova</span></div>
+      <h4>Novelinha: o teimoso</h4>
+      <p>O mesmo s&oacute;cio faz os dois personagens (troca de bon&eacute;). Cliente: &ldquo;Vou comprar, alugar &eacute; jogar dinheiro fora.&rdquo; S&oacute;cio: &ldquo;Quantos dias voc&ecirc; vai usar?&rdquo; Cliente: &ldquo;Uma semana.&rdquo; S&oacute;cio olha pra c&acirc;mera em sil&ecirc;ncio.</p>
+      <span class="tela">Faz a conta. 😄</span>
+    </div>
+    <div class="reel">
+      <div class="reel-head"><span class="reel-dia">Qua 10</span><span class="badge b-meio">Confian&ccedil;a</span></div>
+      <h4>Mito ou verdade: alugar &eacute; caro?</h4>
+      <div class="fala">&ldquo;Alugar &eacute; caro? Vamos &agrave; conta: uma betoneira nova custa mais de 3 mil. Pra usar 10 dias na obra. Alugando, voc&ecirc; paga uma fra&ccedil;&atilde;o disso &mdash; e devolve sem se preocupar com manuten&ccedil;&atilde;o, espa&ccedil;o pra guardar ou ferrugem. Caro &eacute; pagar 3 mil numa ferramenta que vai dormir no dep&oacute;sito.&rdquo;</div>
+    </div>
+    <div class="reel">
+      <div class="reel-head"><span class="reel-dia">Qui 11</span><span class="badge b-topo">Gente nova</span></div>
+      <h4>Frase na tela: o or&ccedil;amento de dezembro</h4>
+      <span class="tela">Dezembro: presente, ceia, viagem&hellip; e a obra. Alguma coisa tinha que ser alugada. 😅</span>
+      <p style="margin-top:8px">Legenda: &ldquo;A gente resolve a parte da obra. Salva a&iacute;.&rdquo;</p>
+    </div>
+    <div class="reel">
+      <div class="reel-head"><span class="reel-dia">Sex 12</span><span class="badge b-fundo">Venda</span></div>
+      <h4>Caso real da semana</h4>
+      <div class="fala">&ldquo;Essa semana um cliente chamou de manh&atilde; precisando de martelete pra ontem. Meio-dia o equipamento tava na obra dele. Se a sua obra precisa de equipamento sem enrola&ccedil;&atilde;o, chama no WhatsApp &mdash; link no perfil.&rdquo;</div>
+    </div>
+  </div>
+
+  <!-- SEMANA 3 -->
+  <div class="section">
+    <div class="section-tag">Semana 3 &middot; 15 a 19/12</div>
+    <div class="section-title">A corrida do <em>Natal</em></div>
+    <p class="section-desc">Tema da semana: &uacute;ltima semana &uacute;til inteira antes do Natal &mdash; urg&ecirc;ncia m&aacute;xima.</p>
+
+    <div class="reel">
+      <div class="reel-head"><span class="reel-dia">Seg 15</span><span class="badge b-topo">Gente nova</span></div>
+      <h4>Faltam 10 dias</h4>
+      <p>S&oacute;cio mostrando 10 dedos pra c&acirc;mera, cara s&eacute;ria. Frase na tela:</p>
+      <span class="tela">Faltam 10 dias pro Natal. A pergunta n&atilde;o &eacute; se d&aacute; tempo. &Eacute; se voc&ecirc; come&ccedil;a hoje.</span>
+    </div>
+    <div class="reel">
+      <div class="reel-head"><span class="reel-dia">Ter 16</span><span class="badge b-topo">Gente nova</span></div>
+      <h4>Novelinha: a sogra vem a&iacute;</h4>
+      <p>Personagem 1 (desesperado): &ldquo;Minha sogra chega dia 24 e a varanda t&aacute; no contrapiso!&rdquo; Personagem 2 (calmo, bon&eacute; AFL): &ldquo;Betoneira hoje &agrave; tarde na sua obra. Respira.&rdquo;</p>
+      <span class="tela">A AFL j&aacute; salvou muito Natal. 🎄</span>
+    </div>
+    <div class="reel">
+      <div class="reel-head"><span class="reel-dia">Qua 17</span><span class="badge b-meio">Confian&ccedil;a</span></div>
+      <h4>Respondendo a pergunta da semana</h4>
+      <div class="fala">&ldquo;Pergunta que mais chegou no WhatsApp: &lsquo;at&eacute; quando voc&ecirc;s entregam antes do Natal?&rsquo; A gente entrega at&eacute; o dia 24 de manh&atilde;. Depois disso, s&oacute; dia 26. Ent&atilde;o se a obra precisa andar na semana do Natal, garante o equipamento agora.&rdquo;</div>
+    </div>
+    <div class="reel">
+      <div class="reel-head"><span class="reel-dia">Qui 18</span><span class="badge b-topo">Gente nova</span></div>
+      <h4>POV: a ceia na casa nova</h4>
+      <p>Cena aspiracional: mesa posta improvisada na obra/varanda, s&oacute;cio brindando pra c&acirc;mera. Frase na tela:</p>
+      <span class="tela">POV: deu tempo. A ceia vai ser na casa nova. 🥂</span>
+      <p style="margin-top:8px">Legenda: &ldquo;&Eacute; disso que a gente gosta. Marca quem vai conseguir.&rdquo;</p>
+    </div>
+    <div class="reel">
+      <div class="reel-head"><span class="reel-dia">Sex 19</span><span class="badge b-fundo">Venda</span></div>
+      <h4>&Uacute;ltimo prazo antes do Natal</h4>
+      <div class="fala">&ldquo;Aviso de amigo: essa &eacute; a &uacute;ltima semana pra alugar e receber antes do Natal. Dia 24 ao meio-dia o caminh&atilde;o para. Chama no WhatsApp agora e termina a obra com a fam&iacute;lia em casa.&rdquo;</div>
+      <span class="tela">ENTREGAS AT&Eacute; 24/12 AO MEIO-DIA</span>
+    </div>
+  </div>
+
+  <!-- SEMANA 4 -->
+  <div class="section">
+    <div class="section-tag">Semana 4 &middot; 26 a 31/12</div>
+    <div class="section-title">Virada: ano novo, <em>obra nova</em></div>
+    <p class="section-desc">Tema da semana: retrospectiva e promessa de ano novo &mdash; preparando janeiro.</p>
+
+    <div class="reel">
+      <div class="reel-head"><span class="reel-dia">Sex 26</span><span class="badge b-topo">Gente nova</span></div>
+      <h4>Sobrevivemos ao Natal</h4>
+      <p>S&oacute;cio sentado num equipamento, exausto e rindo. Frase na tela:</p>
+      <span class="tela">Status: sobrevivi ao dezembro da obra. 😮‍💨</span>
+      <p style="margin-top:8px">Legenda: &ldquo;Quem mais? Conta a&iacute; como foi a corrida.&rdquo;</p>
+    </div>
+    <div class="reel">
+      <div class="reel-head"><span class="reel-dia">Seg 29</span><span class="badge b-meio">Confian&ccedil;a</span></div>
+      <h4>Retrospectiva AFL 2026</h4>
+      <p>Cortes r&aacute;pidos do ano: entregas, p&aacute;tio, equipamentos, clientes (com autoriza&ccedil;&atilde;o). Narra&ccedil;&atilde;o:</p>
+      <div class="fala">&ldquo;2026 foi o ano que a AFL come&ccedil;ou a fazer obra andar em Barreiras. Obrigado a cada cliente que confiou. Em 2027 tem mais equipamento, mais entrega e mais obra pronta.&rdquo;</div>
+    </div>
+    <div class="reel">
+      <div class="reel-head"><span class="reel-dia">Ter 30</span><span class="badge b-topo">Gente nova</span></div>
+      <h4>A promessa de todo ano</h4>
+      <span class="tela">&ldquo;Ano que vem eu termino a obra.&rdquo; &mdash; voc&ecirc;, todo dia 31. 😂</span>
+      <p style="margin-top:8px">Legenda: &ldquo;2027 &eacute; o ano. Marca quem promete isso desde 2024.&rdquo;</p>
+    </div>
+    <div class="reel">
+      <div class="reel-head"><span class="reel-dia">Qua 31</span><span class="badge b-fundo">Venda</span></div>
+      <h4>Comece janeiro com a obra andando</h4>
+      <div class="fala">&ldquo;Pra 2027: menos promessa, mais obra pronta. A gente abre dia 02 com o p&aacute;tio cheio. Chama no WhatsApp e j&aacute; deixa o seu equipamento agendado pra primeira semana do ano. Feliz ano novo!&rdquo;</div>
+    </div>
+  </div>
+
+  <!-- STORIES DEZEMBRO -->
+  <div class="section">
+    <div class="section-tag">Stories de dezembro</div>
+    <div class="section-title">A rotina + as <em>datas-chave</em></div>
+    <p class="section-desc">A rotina semanal de stories (explicada na p&aacute;gina da estrat&eacute;gia) continua valendo. Em dezembro, entram estes momentos especiais:</p>
+    <div class="card">
+      <div class="tabela-scroll">
+      <table class="story-tabela">
+        <tr><th>Data</th><th>Story especial</th></tr>
+        <tr><td><strong>01/12</strong></td><td>Abertura do m&ecirc;s: arte &ldquo;Casa Pronta para o Natal&rdquo; + &ldquo;dezembro come&ccedil;ou, sua obra termina esse ano?&rdquo; com enquete SIM / PRECISO DE AJUDA.</td></tr>
+        <tr><td><strong>Toda sexta</strong></td><td>&ldquo;Contagem do Natal&rdquo;: quantos dias faltam + um equipamento em destaque que resolve a reta final.</td></tr>
+        <tr><td><strong>22 e 23/12</strong></td><td>Aviso de prazo: &ldquo;&uacute;ltimas entregas antes do Natal dia 24 ao meio-dia&rdquo; + seta pro WhatsApp.</td></tr>
+        <tr><td><strong>24/12</strong></td><td>Papai Noel da Obra deseja Feliz Natal (foto 3 da sess&atilde;o) + hor&aacute;rio de funcionamento das festas.</td></tr>
+        <tr><td><strong>25/12</strong></td><td>S&oacute; uma mensagem de Natal, sem venda. Marca que &eacute; gente de verdade.</td></tr>
+        <tr><td><strong>31/12</strong></td><td>Retrospectiva r&aacute;pida do ano em 3 stories + &ldquo;em 2027 a gente constr&oacute;i junto&rdquo;.</td></tr>
+      </table>
+      </div>
+    </div>
+    <div class="nota"><strong>Grava&ccedil;&atilde;o em lote:</strong> os 5 v&iacute;deos de cada semana saem em uma manh&atilde; de grava&ccedil;&atilde;o (segunda cedo). A sess&atilde;o do Papai Noel (fotos + 2 v&iacute;deos) rende conte&uacute;do org&acirc;nico E an&uacute;ncio pago &mdash; um esfor&ccedil;o, dois usos.</div>
+  </div>
+
+</div>
+</body>
+</html>
