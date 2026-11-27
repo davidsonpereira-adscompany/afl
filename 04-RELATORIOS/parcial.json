@@ -8,7 +8,7 @@
     "557799982666",
     "5577998993591"
   ],
-  "observacao": "destinos = grupo A.C 42 #REI DOS IMPORTADOS + AFL BA (compartilhado com o projeto Rei dos Importados). copia = WhatsApp do Davidson. link_painel vazio = segunda mensagem não é enviada (painel em implantação).",
-  "link_painel": "",
+  "observacao": "destinos = grupo A.C 42 #REI DOS IMPORTADOS + AFL BA (compartilhado com o projeto Rei dos Importados). copia = WhatsApp do Davidson. link_painel preenchido = a parcial vai seguida da mensagem com o link do Painel de Resultados.",
+  "link_painel": "https://davidsonpereira-adscompany.github.io/afl/04-RELATORIOS/dashboard.html",
   "mensagem_link": "📊 *Painel de Resultados — AFL*\n\nTodos os números dos anúncios, atualizados toda manhã, em uma página só:\n{link}\n\n💡 Toque no *i* ao lado de cada número para ver o que ele quer dizer."
 }
