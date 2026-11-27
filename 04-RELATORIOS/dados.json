@@ -1,0 +1,46 @@
+{
+  "dias": [],
+  "grupos": [
+    {
+      "id": "120252126588780749",
+      "nome": "[AFL] Barreiras e regiao - WhatsApp",
+      "investido": 10.14,
+      "conversas": 1,
+      "alcance": 657,
+      "impressoes": 827,
+      "cliques": 23,
+      "status": "ACTIVE"
+    }
+  ],
+  "anuncios": [
+    {
+      "id": "120252126617550749",
+      "nome": "[AFL] Video 01 - Institucional - WhatsApp",
+      "grupo": "A",
+      "investido": 10.14,
+      "conversas": 1,
+      "alcance": 657,
+      "impressoes": 827,
+      "cliques": 23,
+      "status": "ACTIVE"
+    }
+  ],
+  "leitura": "<strong>Campanha aprovada e no ar desde 26/11.</strong> No primeiro dia o anúncio já alcançou 657 pessoas em Barreiras, gerou 23 cliques e a primeira conversa no WhatsApp. Os números por dia começam a ser registrados automaticamente a partir de agora.",
+  "alcance_unico": {
+    "ate": "2026-11-27",
+    "tudo": {
+      "alcance": 657,
+      "impressoes": 827,
+      "grupos": {
+        "A | Barreiras": 657
+      }
+    }
+  },
+  "campanha": {
+    "status": "ACTIVE"
+  },
+  "atualizado_em": "2026-11-27T10:55:00-03:00",
+  "atualizacoes": [
+    "2026-11-27T10:55:00-03:00"
+  ]
+}
