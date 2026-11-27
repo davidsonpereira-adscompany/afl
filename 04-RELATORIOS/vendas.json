@@ -1,5 +1,11 @@
 {
-  "atualizado_em": "2026-11-27T14:54-03:00",
+  "atualizado_em": "2026-11-27T14:55-03:00",
   "fonte": "Controle Diário (planilha da cliente)",
-  "vendas": []
+  "vendas": [
+    {
+      "data": "2026-11-26",
+      "vendas": 1,
+      "valor_vendido": 100.0
+    }
+  ]
 }
