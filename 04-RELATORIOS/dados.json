@@ -110,17 +110,17 @@
     },
     {
       "data": "2026-12-02",
-      "investido": 12.8,
+      "investido": 12.82,
       "conversas": 1,
-      "alcance": 1098,
-      "impressoes": 1339,
+      "alcance": 1100,
+      "impressoes": 1340,
       "cliques": 5,
       "engajamentos": 307,
       "campanhas": {
         "A | Barreiras": {
-          "investido": 12.8,
+          "investido": 12.82,
           "conversas": 1,
-          "alcance": 1098
+          "alcance": 1100
         }
       },
       "vendas": null,
@@ -128,17 +128,17 @@
     },
     {
       "data": "2026-12-03",
-      "investido": 16.79,
+      "investido": 16.86,
       "conversas": 0,
-      "alcance": 1434,
-      "impressoes": 1785,
+      "alcance": 1442,
+      "impressoes": 1793,
       "cliques": 4,
-      "engajamentos": 387,
+      "engajamentos": 389,
       "campanhas": {
         "A | Barreiras": {
-          "investido": 16.79,
+          "investido": 16.86,
           "conversas": 0,
-          "alcance": 1434
+          "alcance": 1442
         }
       },
       "vendas": null,
@@ -146,17 +146,35 @@
     },
     {
       "data": "2026-12-04",
-      "investido": 0.36,
+      "investido": 8.71,
       "conversas": 0,
-      "alcance": 35,
-      "impressoes": 40,
-      "cliques": 0,
+      "alcance": 932,
+      "impressoes": 1131,
+      "cliques": 2,
+      "engajamentos": 247,
+      "campanhas": {
+        "A | Barreiras": {
+          "investido": 8.71,
+          "conversas": 0,
+          "alcance": 932
+        }
+      },
+      "vendas": null,
+      "valor_vendido": null
+    },
+    {
+      "data": "2026-12-05",
+      "investido": 0.98,
+      "conversas": 0,
+      "alcance": 70,
+      "impressoes": 79,
+      "cliques": 1,
       "engajamentos": 13,
       "campanhas": {
         "A | Barreiras": {
-          "investido": 0.36,
+          "investido": 0.98,
           "conversas": 0,
-          "alcance": 35
+          "alcance": 75
         }
       },
       "vendas": null,
@@ -167,11 +185,11 @@
     {
       "id": "120252126588780749",
       "nome": "[AFL] Barreiras e regiao - WhatsApp",
-      "investido": 115.99,
+      "investido": 125.41,
       "conversas": 7,
-      "alcance": 4825,
-      "impressoes": 10983,
-      "cliques": 34,
+      "alcance": 5160,
+      "impressoes": 12162,
+      "cliques": 37,
       "status": "ACTIVE"
     }
   ],
@@ -180,57 +198,57 @@
       "id": "120252126617550749",
       "nome": "[AFL] Video 01 - Institucional - WhatsApp",
       "grupo": "A",
-      "investido": 115.99,
+      "investido": 125.41,
       "conversas": 7,
-      "alcance": 4825,
-      "impressoes": 10983,
-      "cliques": 34,
+      "alcance": 5160,
+      "impressoes": 12162,
+      "cliques": 37,
       "status": "ACTIVE"
     }
   ],
-  "leitura": "<strong>Campanha ativa, mas o custo por conversa segue alto.</strong> Desde 26/11 já investimos R$ 115,99 e tivemos 7 conversas iniciadas no WhatsApp, a um custo médio de R$ 16,57 por conversa. Ontem (03/12) foram R$ 16,79 investidos sem nenhuma conversa nova. Vamos avaliar ajustes no anúncio ou no público para melhorar esse custo nos próximos dias.",
+  "leitura": "<strong>A campanha está rodando bem, mas os últimos dias pegaram pesado.</strong> Desde 26/11 já foram investidos R$ 125,41 e 7 conversas iniciadas no WhatsApp (custo médio de R$ 17,92 por conversa), mas nos últimos 3 dias (03 a 05/12) o anúncio gastou e não trouxe nenhuma conversa nova. Vamos olhar o anúncio de perto nos próximos dias para ver se é só uma oscilação ou se precisa de ajuste.",
   "alcance_unico": {
-    "ate": "2026-12-04",
+    "ate": "2026-12-05",
     "7": {
-      "alcance": 4586,
-      "impressoes": 9277,
+      "alcance": 4608,
+      "impressoes": 8925,
       "grupos": {
-        "A | Barreiras": 4586
+        "A | Barreiras": 4608
       }
     },
     "14": {
-      "alcance": 4825,
-      "impressoes": 10983,
+      "alcance": 5160,
+      "impressoes": 12162,
       "grupos": {
-        "A | Barreiras": 4825
+        "A | Barreiras": 5160
       }
     },
     "30": {
-      "alcance": 4825,
-      "impressoes": 10983,
+      "alcance": 5160,
+      "impressoes": 12162,
       "grupos": {
-        "A | Barreiras": 4825
+        "A | Barreiras": 5160
       }
     },
     "mes": {
-      "alcance": 3144,
-      "impressoes": 4881,
+      "alcance": 3639,
+      "impressoes": 6060,
       "grupos": {
-        "A | Barreiras": 3144
+        "A | Barreiras": 3639
       }
     },
     "tudo": {
-      "alcance": 4825,
-      "impressoes": 10983,
+      "alcance": 5160,
+      "impressoes": 12162,
       "grupos": {
-        "A | Barreiras": 4825
+        "A | Barreiras": 5160
       }
     }
   },
   "campanha": {
     "status": "ACTIVE"
   },
-  "atualizado_em": "2026-12-04T07:20:00-03:00",
+  "atualizado_em": "2026-12-05T07:20:00-03:00",
   "atualizacoes": [
     "2026-11-27T10:55:00-03:00",
     "2026-11-28T07:20:00-03:00",
@@ -239,6 +257,7 @@
     "2026-12-01T07:20:46-03:00",
     "2026-12-02T07:25:00-03:00",
     "2026-12-03T07:20:25-03:00",
-    "2026-12-04T07:20:00-03:00"
+    "2026-12-04T07:20:00-03:00",
+    "2026-12-05T07:20:00-03:00"
   ]
 }
