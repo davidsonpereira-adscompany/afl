@@ -292,15 +292,15 @@
       "data": "2026-12-12",
       "investido": 14.93,
       "conversas": 1,
-      "alcance": 1102,
-      "impressoes": 1412,
+      "alcance": 1103,
+      "impressoes": 1415,
       "cliques": 9,
-      "engajamentos": 285,
+      "engajamentos": 286,
       "campanhas": {
         "A | Barreiras": {
           "investido": 14.93,
           "conversas": 1,
-          "alcance": 1102
+          "alcance": 1103
         }
       },
       "vendas": null,
@@ -308,17 +308,35 @@
     },
     {
       "data": "2026-12-13",
-      "investido": 0.61,
-      "conversas": 1,
-      "alcance": 51,
-      "impressoes": 62,
-      "cliques": 1,
-      "engajamentos": 10,
+      "investido": 9.19,
+      "conversas": 2,
+      "alcance": 767,
+      "impressoes": 887,
+      "cliques": 4,
+      "engajamentos": 169,
       "campanhas": {
         "A | Barreiras": {
-          "investido": 0.61,
-          "conversas": 1,
-          "alcance": 51
+          "investido": 9.19,
+          "conversas": 2,
+          "alcance": 767
+        }
+      },
+      "vendas": null,
+      "valor_vendido": null
+    },
+    {
+      "data": "2026-12-14",
+      "investido": 0,
+      "conversas": 0,
+      "alcance": 0,
+      "impressoes": 0,
+      "cliques": 0,
+      "engajamentos": 0,
+      "campanhas": {
+        "A | Barreiras": {
+          "investido": 0.0,
+          "conversas": 0,
+          "alcance": 0
         }
       },
       "vendas": null,
@@ -329,11 +347,11 @@
     {
       "id": "120252126588780749",
       "nome": "[AFL] Barreiras e regiao - WhatsApp",
-      "investido": 247.92,
-      "conversas": 18,
-      "alcance": 7832,
-      "impressoes": 23469,
-      "cliques": 72,
+      "investido": 256.5,
+      "conversas": 19,
+      "alcance": 8096,
+      "impressoes": 24297,
+      "cliques": 75,
       "status": "ACTIVE"
     }
   ],
@@ -342,57 +360,57 @@
       "id": "120252126617550749",
       "nome": "[AFL] Video 01 - Institucional - WhatsApp",
       "grupo": "A",
-      "investido": 247.92,
-      "conversas": 18,
-      "alcance": 7832,
-      "impressoes": 23469,
-      "cliques": 72,
+      "investido": 256.5,
+      "conversas": 19,
+      "alcance": 8096,
+      "impressoes": 24297,
+      "cliques": 75,
       "status": "ACTIVE"
     }
   ],
-  "leitura": "<strong>A campanha está no ar desde 26/11 e já gerou 18 conversas no WhatsApp.</strong> No total foram investidos R$ 247,92, um custo médio de R$ 13,77 por conversa; ontem o investimento foi de R$ 14,93 e trouxe 1 conversa. Nos últimos dias o custo por conversa subiu, então o próximo passo é ajustar o grupo de anúncios para recuperar o equilíbrio.",
+  "leitura": "<strong>A campanha segue ativa e trazendo conversas no WhatsApp todos os dias.</strong> Desde o início, em 26/11, já foram investidos R$ 256,50 e geradas 19 conversas, um custo médio de R$ 13,50 por conversa. Ontem (13/12) foram R$ 9,19 investidos e 2 conversas, um custo de R$ 4,60 — dentro do esperado. O próximo passo é continuar acompanhando o custo por conversa de perto, já que ele variou nos últimos dias.",
   "alcance_unico": {
-    "ate": "2026-12-13",
+    "ate": "2026-12-14",
     "7": {
-      "alcance": 4303,
-      "impressoes": 8515,
+      "alcance": 3898,
+      "impressoes": 7664,
       "grupos": {
-        "A | Barreiras": 4303
+        "A | Barreiras": 3898
       }
     },
     "14": {
-      "alcance": 7299,
-      "impressoes": 19146,
+      "alcance": 7245,
+      "impressoes": 18195,
       "grupos": {
-        "A | Barreiras": 7299
+        "A | Barreiras": 7245
       }
     },
     "30": {
-      "alcance": 7832,
-      "impressoes": 23469,
+      "alcance": 8096,
+      "impressoes": 24297,
       "grupos": {
-        "A | Barreiras": 7832
+        "A | Barreiras": 8096
       }
     },
     "mes": {
-      "alcance": 6998,
-      "impressoes": 17367,
+      "alcance": 7245,
+      "impressoes": 18195,
       "grupos": {
-        "A | Barreiras": 6998
+        "A | Barreiras": 7245
       }
     },
     "tudo": {
-      "alcance": 7832,
-      "impressoes": 23469,
+      "alcance": 8096,
+      "impressoes": 24297,
       "grupos": {
-        "A | Barreiras": 7832
+        "A | Barreiras": 8096
       }
     }
   },
   "campanha": {
     "status": "ACTIVE"
   },
-  "atualizado_em": "2026-12-13T07:19:52-03:00",
+  "atualizado_em": "2026-12-14T07:18:00-03:00",
   "atualizacoes": [
     "2026-11-27T10:55:00-03:00",
     "2026-11-28T07:20:00-03:00",
@@ -410,6 +428,7 @@
     "2026-12-10T07:19:00-03:00",
     "2026-12-11T07:21:34-03:00",
     "2026-12-12T07:21:00-03:00",
-    "2026-12-13T07:19:52-03:00"
+    "2026-12-13T07:19:52-03:00",
+    "2026-12-14T07:18:00-03:00"
   ]
 }
