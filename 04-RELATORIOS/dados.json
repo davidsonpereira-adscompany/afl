@@ -311,7 +311,7 @@
       "investido": 9.19,
       "conversas": 2,
       "alcance": 767,
-      "impressoes": 887,
+      "impressoes": 888,
       "cliques": 4,
       "engajamentos": 169,
       "campanhas": {
@@ -326,17 +326,35 @@
     },
     {
       "data": "2026-12-14",
-      "investido": 0,
-      "conversas": 0,
-      "alcance": 0,
-      "impressoes": 0,
-      "cliques": 0,
-      "engajamentos": 0,
+      "investido": 18.21,
+      "conversas": 1,
+      "alcance": 1353,
+      "impressoes": 1573,
+      "cliques": 4,
+      "engajamentos": 344,
       "campanhas": {
         "A | Barreiras": {
-          "investido": 0.0,
-          "conversas": 0,
-          "alcance": 0
+          "investido": 18.21,
+          "conversas": 1,
+          "alcance": 1353
+        }
+      },
+      "vendas": null,
+      "valor_vendido": null
+    },
+    {
+      "data": "2026-12-15",
+      "investido": 3.49,
+      "conversas": 1,
+      "alcance": 219,
+      "impressoes": 249,
+      "cliques": 2,
+      "engajamentos": 51,
+      "campanhas": {
+        "A | Barreiras": {
+          "investido": 3.49,
+          "conversas": 1,
+          "alcance": 219
         }
       },
       "vendas": null,
@@ -347,11 +365,11 @@
     {
       "id": "120252126588780749",
       "nome": "[AFL] Barreiras e regiao - WhatsApp",
-      "investido": 256.5,
-      "conversas": 19,
-      "alcance": 8096,
-      "impressoes": 24297,
-      "cliques": 75,
+      "investido": 278.2,
+      "conversas": 21,
+      "alcance": 8566,
+      "impressoes": 26120,
+      "cliques": 81,
       "status": "ACTIVE"
     }
   ],
@@ -360,57 +378,57 @@
       "id": "120252126617550749",
       "nome": "[AFL] Video 01 - Institucional - WhatsApp",
       "grupo": "A",
-      "investido": 256.5,
-      "conversas": 19,
-      "alcance": 8096,
-      "impressoes": 24297,
-      "cliques": 75,
+      "investido": 278.2,
+      "conversas": 21,
+      "alcance": 8566,
+      "impressoes": 26120,
+      "cliques": 81,
       "status": "ACTIVE"
     }
   ],
-  "leitura": "<strong>A campanha segue ativa e trazendo conversas no WhatsApp todos os dias.</strong> Desde o início, em 26/11, já foram investidos R$ 256,50 e geradas 19 conversas, um custo médio de R$ 13,50 por conversa. Ontem (13/12) foram R$ 9,19 investidos e 2 conversas, um custo de R$ 4,60 — dentro do esperado. O próximo passo é continuar acompanhando o custo por conversa de perto, já que ele variou nos últimos dias.",
+  "leitura": "<strong>A campanha segue ativa e trazendo gente para o WhatsApp.</strong> Desde o dia 26/11 já foram investidos R$ 278,20 e isso trouxe 21 conversas no WhatsApp, a um custo médio de R$ 13,25 por conversa; ontem entrou 1 conversa nova com R$ 18,21 investidos. O próximo passo é manter o anúncio rodando como está e seguir de perto o custo de cada conversa nos próximos dias.",
   "alcance_unico": {
-    "ate": "2026-12-14",
+    "ate": "2026-12-15",
     "7": {
-      "alcance": 3898,
-      "impressoes": 7664,
+      "alcance": 4314,
+      "impressoes": 7940,
       "grupos": {
-        "A | Barreiras": 3898
+        "A | Barreiras": 4314
       }
     },
     "14": {
-      "alcance": 7245,
-      "impressoes": 18195,
+      "alcance": 7284,
+      "impressoes": 18301,
       "grupos": {
-        "A | Barreiras": 7245
+        "A | Barreiras": 7284
       }
     },
     "30": {
-      "alcance": 8096,
-      "impressoes": 24297,
+      "alcance": 8566,
+      "impressoes": 26120,
       "grupos": {
-        "A | Barreiras": 8096
+        "A | Barreiras": 8566
       }
     },
     "mes": {
-      "alcance": 7245,
-      "impressoes": 18195,
+      "alcance": 7751,
+      "impressoes": 20018,
       "grupos": {
-        "A | Barreiras": 7245
+        "A | Barreiras": 7751
       }
     },
     "tudo": {
-      "alcance": 8096,
-      "impressoes": 24297,
+      "alcance": 8566,
+      "impressoes": 26120,
       "grupos": {
-        "A | Barreiras": 8096
+        "A | Barreiras": 8566
       }
     }
   },
   "campanha": {
     "status": "ACTIVE"
   },
-  "atualizado_em": "2026-12-14T07:18:00-03:00",
+  "atualizado_em": "2026-12-15T07:20:56-03:00",
   "atualizacoes": [
     "2026-11-27T10:55:00-03:00",
     "2026-11-28T07:20:00-03:00",
@@ -429,6 +447,7 @@
     "2026-12-11T07:21:34-03:00",
     "2026-12-12T07:21:00-03:00",
     "2026-12-13T07:19:52-03:00",
-    "2026-12-14T07:18:00-03:00"
+    "2026-12-14T07:18:00-03:00",
+    "2026-12-15T07:20:56-03:00"
   ]
 }
